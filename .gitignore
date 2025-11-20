@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Alkost | AI-скрипты для Roblox</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        :root {
+            --bg: #0d1117;
+            --card: #161b22;
+            --accent: #58a6ff;
+            --text: #c9d1d9;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        header {
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 1px solid #30363d;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            color: var(--accent);
+        }
+        header p {
+            font-size: 1.1rem;
+            margin-top: .5rem;
+        }
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            gap: 1.5rem;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        }
+        .script-card {
+            background: var(--card);
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform .2s;
+        }
+        .script-card:hover {
+            transform: translateY(-4px);
+        }
+        .script-card h3 {
+            color: var(--accent);
+            margin-bottom: .5rem;
+        }
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: .25rem;
+            margin: .75rem 0;
+        }
+        .tag {
+            background: #238636;
+            color: #fff;
+            padding: .15rem .5rem;
+            border-radius: 12px;
+            font-size: .75rem;
+        }
+        .btn {
+            margin-top: 1rem;
+            padding: .5rem 1.2rem;
+            background: var(--accent);
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: .95rem;
+            text-decoration: none;
+            text-align: center;
+        }
+        .btn:hover {
+            background: #1f6feb;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            font-size: .9rem;
+            opacity: .6;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Alkost</h1>
+        <p>AI-скрипты под любую Roblox-игру</p>
+    </header>
+
+    <main>
+        <!-- Пример карточек -->
+        <div class="script-card">
+            <div>
+                <h3>Pet Simulator X</h3>
+                <p>Авто-фарм, открытие яиц, телепорт к сундукам. Полностью на Lua + AI.</p>
+                <div class="tags">
+                    <span class="tag">Lua</span><span class="tag">AI</span><span class="tag">AutoFarm</span>
+                </div>
+            </div>
+            <a class="btn" href="https://github.com/Alkost/psx-ai" target="_blank">Скачать</a>
+        </div>
+
+        <div class="script-card">
+            <div>
+                <h3>Blox Fruits</h3>
+                <p>AI-Route для быстрого качания: выбирает острова под уровень, фармит NPC.</p>
+                <div class="tags">
+                    <span class="tag">Lua</span><span class="tag">PathFind</span><span class="tag">Grind</span>
+                </div>
+            </div>
+            <a class="btn" href="https://github.com/Alkost/bf-ai-route" target="_blank">Скачать</a>
+        </div>
+
+        <div class="script-card">
+            <div>
+                <h3>Doors</h3>
+                <p>Распознавание звуков entity через AI + автопобег.</p>
+                <div class="tags">
+                    <span class="tag">SoundAI</span><span class="tag">Doors</span><span class="tag">Survival</span>
+                </div>
+            </div>
+            <a class="btn" href="https://github.com/Alkost/doors-audio" target="_blank">Скачать</a>
+        </div>
+
+        <div class="script-card">
+            <div>
+                <h3>Universal AI Executor</h3>
+                <p>Генерирует скрипт под **любую** игру по текстовому описанию. Основан на RoPilot.</p>
+                <div class="tags">
+                    <span class="tag">GPT-4o</span><span class="tag">RoPilot</span><span class="tag">Universal</span>
+                </div>
+            </div>
+            <a class="btn" href="https://github.com/Alkost/universal-ai-exec" target="_blank">Скачать</a>
+        </div>
+    </main>
+
+    <footer>
+        © 2025 Alkost. Not affiliated with Roblox Corp.
+    </footer>
+</body>
+</html>
